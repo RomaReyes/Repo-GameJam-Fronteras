@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Item_Recolectable
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   id: 
-  nombre: 
+  nombre: cubo
   descripcion: 
   icono: {fileID: 0}
   tipoObjeto: 0
